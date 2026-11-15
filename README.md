@@ -1,5 +1,7 @@
 # ZJGiscus
 
+[![License](https://img.shields.io/badge/License-Apache%202.0--Commons%20Clause-blue)](LICENSE)
+
 个人博客 [ZJBlog](https://www.zhijie.online) 的评论后端仓库：站点评论区由 [giscus](https://giscus.app) 驱动，评论数据全部存放在本仓库的 GitHub Discussions 中。本仓库不含源码，仅承载评论。代理开发指南见 [AGENTS.md](AGENTS.md)。
 
 ## 工作方式
